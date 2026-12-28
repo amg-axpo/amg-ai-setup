@@ -1,0 +1,153 @@
+/*
+ * Axpo design tokens — source of truth: Axpo_Colours_Brand_Supporting_RGB.ase
+ * Import this file first, then axpo-base.css. Never hard-code hex values in pages.
+ */
+:root {
+  /* ---- Brand: Axpo Red (primary accent, base = 500) ---- */
+  --axpo-red-50:  #FFEFF0;
+  --axpo-red-100: #FFCDCF;
+  --axpo-red-200: #FFB4B8;
+  --axpo-red-300: #FF9297;
+  --axpo-red-400: #FF7D83;
+  --axpo-red-500: #FF5D64;
+  --axpo-red-600: #E8555B;
+  --axpo-red-700: #B54247;
+  --axpo-red-800: #8C3337;
+  --axpo-red-900: #6B272A;
+
+  /* ---- Brand: Axpo Blue (primary dark, base = 700) ---- */
+  --axpo-blue-50:  #ECECFA;
+  --axpo-blue-100: #C5C5F0;
+  --axpo-blue-200: #A9A9E9;
+  --axpo-blue-300: #8282DF;
+  --axpo-blue-400: #6A6AD9;
+  --axpo-blue-500: #4545CF;
+  --axpo-blue-600: #3F3FBC;
+  --axpo-blue-700: #313193;
+  --axpo-blue-800: #262672;
+  --axpo-blue-900: #1D1D57;
+
+  /* ---- Supporting: Axpo Grey (text & neutrals, base = 500) ---- */
+  --axpo-grey-0:   #FFFFFF;
+  --axpo-grey-50:  #ECECEC;
+  --axpo-grey-100: #C3C3C3;
+  --axpo-grey-200: #A6A6A6;
+  --axpo-grey-300: #7D7D7D;
+  --axpo-grey-400: #646464;
+  --axpo-grey-500: #3D3D3D;
+  --axpo-grey-600: #383838;
+  --axpo-grey-700: #2B2B2B;
+  --axpo-grey-800: #222222;
+  --axpo-grey-900: #1A1A1A;
+
+  /* ---- Supporting: Axpo Green (positive / success, base = 500) ---- */
+  --axpo-green-50:  #E6F3E6;
+  --axpo-green-100: #B0D9B0;
+  --axpo-green-200: #8AC68A;
+  --axpo-green-300: #54AD54;
+  --axpo-green-400: #339D33;
+  --axpo-green-500: #008400;
+  --axpo-green-600: #007800;
+  --axpo-green-700: #005E00;
+  --axpo-green-800: #004900;
+  --axpo-green-900: #003700;
+
+  /* ---- Vibrant Energy gradient (from official logo / gradient SVG) ---- */
+  --axpo-gradient-stops:
+    #FFED57 0%, #FF5D64 13%, #FF3254 36%, #FF416A 55%,
+    #D44181 60%, #8743AA 70%, #5744C4 77%, #4545CF 81%;
+  --axpo-gradient: linear-gradient(135deg, var(--axpo-gradient-stops));
+  /* Softer 3-stop variant for large backgrounds (hero, banners) */
+  --axpo-gradient-soft: linear-gradient(135deg, #FFED57 0%, #FF5D64 35%, #4545CF 100%);
+
+  /* ---- Semantic roles (use these in components) ---- */
+  --color-bg:              var(--axpo-grey-0);
+  --color-surface:         var(--axpo-grey-0);
+  --color-surface-muted:   #F7F7F7;
+  --color-border:          var(--axpo-grey-50);
+  --color-border-strong:   var(--axpo-grey-100);
+
+  --color-text:            var(--axpo-grey-500);   /* 10.86:1 on white */
+  --color-text-strong:     var(--axpo-grey-900);
+  --color-text-muted:      var(--axpo-grey-400);   /* 5.92:1 on white */
+  --color-text-inverse:    var(--axpo-grey-0);
+
+  --color-primary:         var(--axpo-blue-700);   /* white text 10.55:1 */
+  --color-primary-hover:   var(--axpo-blue-800);
+  --color-primary-soft:    var(--axpo-blue-50);
+  --color-accent:          var(--axpo-red-500);    /* decorative / large only: 3.0:1 on white */
+  --color-accent-hover:    var(--axpo-red-600);
+  --color-accent-soft:     var(--axpo-red-50);
+  --color-accent-text:     var(--axpo-red-700);    /* red text on white: 5.48:1 */
+  --color-link:            var(--axpo-blue-500);   /* 6.99:1 on white */
+  --color-link-hover:      var(--axpo-blue-700);
+  --color-focus:           var(--axpo-blue-500);
+
+  --color-success:         var(--axpo-green-500);  /* 4.88:1 on white */
+  --color-success-soft:    var(--axpo-green-50);
+  --color-danger:          var(--axpo-red-700);
+  --color-danger-soft:     var(--axpo-red-50);
+  --color-info:            var(--axpo-blue-500);
+  --color-info-soft:       var(--axpo-blue-50);
+  --color-warning:         #8A6D00;                /* off-palette exception: no brand yellow tint ramp */
+  --color-warning-soft:    #FFFBE0;
+
+  /* Data-viz categorical order (max 6 series before grouping into "Other") */
+  --chart-1: var(--axpo-blue-700);
+  --chart-2: var(--axpo-red-500);
+  --chart-3: var(--axpo-blue-300);
+  --chart-4: var(--axpo-red-300);
+  --chart-5: var(--axpo-green-500);
+  --chart-6: var(--axpo-grey-300);
+
+  /* ---- Typography ----
+   * The corporate typeface is not shipped with this skill. Override --font-sans
+   * with the licensed Axpo font if available; the fallback stack is neutral sans. */
+  --font-sans: "Axpo Sans", "Segoe UI", "Helvetica Neue", Arial, system-ui, sans-serif;
+  --font-mono: "Cascadia Code", Consolas, "Courier New", monospace;
+
+  --fs-xs:   0.75rem;   /* 12px */
+  --fs-sm:   0.875rem;  /* 14px */
+  --fs-base: 1rem;      /* 16px */
+  --fs-lg:   1.125rem;  /* 18px */
+  --fs-xl:   1.5rem;    /* 24px */
+  --fs-2xl:  2rem;      /* 32px */
+  --fs-3xl:  clamp(2.25rem, 1.6rem + 2.4vw, 3.5rem); /* display */
+
+  --fw-regular: 400;
+  --fw-medium:  500;
+  --fw-bold:    700;
+
+  --lh-tight: 1.2;
+  --lh-base:  1.5;
+
+  /* ---- Spacing (4px grid) ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+
+  /* ---- Shape & elevation (rounded, soft — mirrors the 12px swatch radius) ---- */
+  --radius-sm:   6px;
+  --radius-md:   12px;
+  --radius-lg:   20px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 1px 2px rgb(26 26 26 / 0.06);
+  --shadow-md: 0 4px 12px rgb(26 26 26 / 0.08);
+  --shadow-lg: 0 12px 32px rgb(29 29 87 / 0.14);
+
+  /* ---- Layout ---- */
+  --container-max: 1200px;
+  --header-height: 64px;
+
+  --transition: 150ms ease-in-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --transition: 0ms; }
+}

@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{PAGE_TITLE}} | Axpo</title>
+  <meta name="description" content="{{PAGE_DESCRIPTION}}">
+  <meta name="theme-color" content="#313193">
+  <link rel="icon" type="image/svg+xml" href="assets/img/Axpo-X_RGB_Gradient.svg">
+  <link rel="stylesheet" href="assets/css/axpo-tokens.css">
+  <link rel="stylesheet" href="assets/css/axpo-base.css">
+</head>
+<body>
+  <a class="ax-skip-link" href="#main">Skip to main content</a>
+
+  <header class="ax-header">
+    <div class="ax-container ax-header__inner">
+      <a class="ax-header__logo" href="./" aria-label="Axpo home">
+        <img src="assets/img/Axpo-Logo_RGB_Gradient.svg" alt="Axpo" width="86" height="32">
+      </a>
+      <nav class="ax-nav" aria-label="Primary">
+        <ul>
+          <li><a href="#overview" aria-current="page">Overview</a></li>
+          <li><a href="#highlights">Highlights</a></li>
+          <li><a href="#data">Data</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <hr class="ax-gradient-bar" aria-hidden="true">
+
+  <main id="main">
+    <section class="ax-hero" id="overview" aria-labelledby="hero-title">
+      <div class="ax-container">
+        <h1 id="hero-title">{{HERO_TITLE}}</h1>
+        <p>{{HERO_SUBTITLE}}</p>
+        <div style="display:flex;gap:var(--space-3);flex-wrap:wrap">
+          <a class="ax-btn ax-btn--accent" href="#highlights">Get started</a>
+          <a class="ax-btn ax-btn--ghost-inverse" href="#data">View data</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ax-section" id="highlights" aria-labelledby="highlights-title">
+      <div class="ax-container">
+        <h2 id="highlights-title">Highlights</h2>
+        <div class="ax-grid">
+          <article class="ax-kpi">
+            <p class="ax-kpi__label">Metric A</p>
+            <p class="ax-kpi__value">1,234</p>
+            <p class="ax-kpi__delta ax-kpi__delta--up"><span aria-hidden="true">▲</span> 4.2% vs. last month</p>
+          </article>
+          <article class="ax-kpi">
+            <p class="ax-kpi__label">Metric B</p>
+            <p class="ax-kpi__value">87%</p>
+            <p class="ax-kpi__delta ax-kpi__delta--down"><span aria-hidden="true">▼</span> 1.1% vs. last month</p>
+          </article>
+          <article class="ax-card ax-card--accent">
+            <span class="ax-badge ax-badge--accent">New</span>
+            <h3 class="ax-card__title">Card title</h3>
+            <p>Short supporting copy. Keep cards to one idea and one primary action.</p>
+            <a href="#">Read more<span class="ax-visually-hidden"> about card title</span></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="ax-section ax-section--muted" id="data" aria-labelledby="data-title">
+      <div class="ax-container">
+        <h2 id="data-title">Data</h2>
+        <div class="ax-table-wrap">
+          <table class="ax-table">
+            <caption>Example table</caption>
+            <thead>
+              <tr><th scope="col">Item</th><th scope="col">Status</th><th scope="col" class="num">Value</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Row 1</td><td><span class="ax-badge ax-badge--success">Active</span></td><td class="num">1,000.00</td></tr>
+              <tr><td>Row 2</td><td><span class="ax-badge ax-badge--neutral">Draft</span></td><td class="num">250.50</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="ax-section" id="contact" aria-labelledby="contact-title">
+      <div class="ax-container">
+        <h2 id="contact-title">Contact</h2>
+        <form class="ax-stack" style="max-width:480px" novalidate>
+          <div class="ax-field">
+            <label class="ax-label" for="email">Email</label>
+            <input class="ax-input" id="email" name="email" type="email" autocomplete="email" required aria-describedby="email-hint">
+            <span class="ax-hint" id="email-hint">We only use this to reply.</span>
+          </div>
+          <button class="ax-btn ax-btn--primary" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ax-footer">
+    <div class="ax-container">
+      <div class="ax-footer__logo">
+        <img src="assets/img/Axpo-Logo_RGB_Solid_White.svg" alt="Axpo" width="76" height="28">
+      </div>
+      <p>&copy; {{YEAR}} Axpo. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
